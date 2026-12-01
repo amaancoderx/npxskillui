@@ -14,7 +14,6 @@
 </div>
 
 ---
-Built for GrowthX Off Campus · code W5NGZJ
 
 ## One-shotted Notion's landing page in minutes with a single line prompt
 
